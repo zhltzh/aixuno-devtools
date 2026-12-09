@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 
 const pages = [
   'index',
+  'ebook-convert',
   'md5-modifier',
   'hash-calculator',
   'timestamp',

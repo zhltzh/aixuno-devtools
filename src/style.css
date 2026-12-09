@@ -1,17 +1,16 @@
+@import url("./vendor/aixuno-ui.css");
+@import url("./vendor/aixuno-ui-auto-dark.css");
+
+/* Site tokens alias the shared AIXUNO system (vendor css above). */
 :root {
-  --bg: #ffffff;
-  --bg-soft: #f6f8fb;
-  --card: #ffffff;
-  --ink: #101522;
-  --ink-soft: #5b6472;
-  --line: #e6eaf1;
-  --accent: #2f6bff;
-  --accent-2: #8b5cf6;
-  --grad: linear-gradient(135deg, #2f6bff 0%, #8b5cf6 100%);
-  --ok: #12a06a;
-  --err: #d92d20;
-  --radius: 14px;
-  --shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 8px 24px rgba(16, 24, 40, 0.08);
+  --bg: var(--paper);
+  --bg-soft: var(--surface);
+  --card: var(--surface-raised);
+  --grad: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
+  --ok: var(--success);
+  --err: var(--danger);
+  --radius: 12px;
+  --shadow: var(--shadow-hover);
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
@@ -63,12 +62,12 @@ body {
 }
 
 .site-network a:hover {
-  color: #fff;
+  color: var(--paper);
   background: rgba(255, 255, 255, 0.08);
 }
 
 .site-network a.current {
-  color: #fff;
+  color: var(--paper);
   background: var(--grad);
   font-weight: 650;
 }
@@ -166,7 +165,7 @@ body {
 }
 
 .lang-btn + .lang-btn { border-left: 1px solid var(--line); }
-.lang-btn.active { background: var(--grad); color: #fff; }
+.lang-btn.active { background: var(--grad); color: var(--paper); }
 
 /* ---------- 通用布局 ---------- */
 
@@ -204,7 +203,7 @@ body {
   letter-spacing: -0.025em;
   line-height: 1.15;
   margin: 14px 0 10px;
-  color: #fff;
+  color: var(--paper);
 }
 
 .page-head h1 .grad {
@@ -293,7 +292,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 
 .btn:disabled { opacity: 0.55; cursor: not-allowed; }
 
-.btn-primary { background: var(--grad); color: #fff; box-shadow: 0 8px 20px rgba(47, 107, 255, 0.26); }
+.btn-primary { background: var(--grad); color: var(--paper); box-shadow: 0 8px 20px rgba(47, 107, 255, 0.26); }
 .btn-primary:hover:not(:disabled) { transform: translateY(-1px); filter: brightness(1.06); }
 
 .btn-secondary { background: var(--card); color: var(--accent); border-color: #c4d2ff; }
@@ -347,9 +346,27 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   flex: 1;
 }
 
+/* 电子书转换元信息 */
+
+.eb-meta { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.eb-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 14px;
+  background: var(--bg-soft);
+  font-size: 13.5px;
+}
+
+.eb-row span { font-size: 12.5px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
+.eb-row strong { color: var(--ink); word-break: break-all; }
+
 .copy-btn {
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--bg);
   border-radius: 8px;
   font-size: 12px;
   padding: 4px 10px;
@@ -404,7 +421,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   letter-spacing: -0.03em;
   line-height: 1.12;
   margin: 16px 0;
-  color: #fff;
+  color: var(--paper);
 }
 
 .hero-band h1 .grad {
@@ -489,7 +506,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 
 .toast {
   position: fixed; bottom: 26px; left: 50%; transform: translateX(-50%);
-  z-index: 210; background: #14181f; color: #fff;
+  z-index: 210; background: #14181f; color: var(--paper);
   font-size: 14px; padding: 10px 20px; border-radius: 999px;
   box-shadow: var(--shadow);
 }
@@ -517,3 +534,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
     padding-top: 48px;
   }
 }
+
+/* theme toggle mount (pages have no header nav) */
+.hero-band .wrap { position: relative; }
+.theme-slot { position: absolute; top: 14px; right: 16px; z-index: 60; }

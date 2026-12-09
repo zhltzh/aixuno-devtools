@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ebook Converter — EPUB to PDF, Word, HTML, TXT — Aixuno Devtools</title>
+    <meta name="description" content="Convert EPUB to PDF, Word, HTML or plain text, or turn Markdown and HTML files into EPUB ebooks — everything runs locally in your browser, nothing is uploaded." />
+    <link rel="canonical" href="https://devtools.aixuno.com/ebook-convert.html" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232f6bff'/%3E%3Cpath fill='%23fff' d='m8 5 5 9.5L18 5h2.5L13 19h-1L5.5 5H8Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./src/style.css" />
+  <script>(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();</script>
+  </head>
+  <body>
+    <div class="page-head">
+      <div class="wrap">
+      <div class="theme-slot"><button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></div>
+        <span class="eyebrow">📚 <span data-i18n="t_ebook_name">Ebook Converter</span></span>
+        <h1><span data-i18n="eb_h1">Ebook Converter</span> <span class="grad" data-i18n="eb_h1_g">local · no upload</span></h1>
+        <p class="lead" data-i18n="eb_lead">Turn EPUB ebooks into PDF, Word, HTML or plain text — or build an EPUB from Markdown and HTML files. Everything runs in your browser, your files never leave your device.</p>
+      </div>
+    </div>
+    <div class="wrap tool-body">
+      <div class="dropzone" id="dz" tabindex="0" role="button">
+        <div class="dz-icon">📚</div>
+        <div class="dz-text" data-i18n="eb_drop">Drop an ebook or document here</div>
+        <div class="dz-hint" data-i18n="eb_drop_hint">EPUB · Markdown (.md) · HTML — converted locally, never uploaded</div>
+      </div>
+
+      <div class="card" id="eb-card" hidden>
+        <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-bottom: 14px">
+          <div style="font-size: 30px" aria-hidden="true">📘</div>
+          <div>
+            <p style="margin: 0; font-weight: 700" id="f-name"></p>
+            <p style="margin: 2px 0 0; font-size: 13px; color: var(--ink-soft)" id="f-size"></p>
+          </div>
+          <button id="btn-reset" class="btn btn-ghost" style="margin-left: auto" data-i18n="eb_pick_other">Choose another file</button>
+        </div>
+        <div id="eb-meta" class="eb-meta"></div>
+        <div id="eb-actions" class="btn-row" style="margin-top: 14px; flex-wrap: wrap"></div>
+        <p id="eb-status" style="margin: 12px 0 0; font-size: 13.5px"></p>
+        <p id="eb-hint" style="margin: 12px 0 0; font-size: 13px; color: var(--ink-soft)" data-i18n="eb_print_hint">PDF is produced via the browser print dialog — choose “Save as PDF”. This keeps every font and image pixel-perfect on any system.</p>
+      </div>
+    </div>
+    <script type="module" src="./src/app/ebook-convert.js"></script>
+  </body>
+</html>

@@ -1,4 +1,5 @@
 export const TOOLS_LIST = [
+  { id: 'ebook-convert', href: './ebook-convert.html', icon: '📚', nameKey: 't_ebook_name', descKey: 't_ebook_desc', group: 'files' },
   { id: 'md5-modifier', href: './md5-modifier.html', icon: '🔁', nameKey: 't_md5_name', descKey: 't_md5_desc', group: 'files' },
   { id: 'hash-calculator', href: './hash-calculator.html', icon: '🔐', nameKey: 't_hash_name', descKey: 't_hash_desc', group: 'files' },
   { id: 'exif-tool', href: './exif-tool.html', icon: '🛰', nameKey: 't_exif_name', descKey: 't_exif_desc', group: 'images' },
