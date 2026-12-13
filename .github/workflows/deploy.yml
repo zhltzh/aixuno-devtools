@@ -36,6 +36,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Generate language variants (zh/ja/ko/de)
+        run: node scripts/gen-lang-variants.mjs
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

@@ -1,4 +1,4 @@
-const STRINGS = {
+export const STRINGS = {
   en: {
     badge_privacy: 'Local processing · nothing is uploaded',
     lang_label: 'Language',
@@ -3006,13 +3006,16 @@ const STORAGE_KEY = 'aixuno-lang';
 let current = detect();
 
 function detect() {
+  // URL path prefix wins (/zh/, /ja/, /ko/, /de/); root serves English
+  const seg = (typeof location !== 'undefined' ? location.pathname : '').split('/').filter(Boolean)[0];
+  if (seg && STRINGS[seg]) return seg;
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved && STRINGS[saved]) return saved;
   } catch (err) {
     // ignore
   }
-  const nav = (navigator.language || 'en').toLowerCase();
+  const nav = ((typeof navigator !== 'undefined' && navigator.language) || 'en').toLowerCase();
   if (nav.startsWith('zh')) return 'zh';
   if (nav.startsWith('ja')) return 'ja';
   if (nav.startsWith('ko')) return 'ko';
