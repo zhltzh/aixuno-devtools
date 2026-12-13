@@ -545,7 +545,8 @@ const STRINGS = {
     net_scan: "Document Scan",
     net_bg: "AI Cutout",
     net_idphoto: "ID Photo",
-    net_restore: "AI Tools",
+    net_restore: "Photo Restore",
+  net_watermark: "Video Watermark",
     net_devtools: "Devtools",
 
     t_ebook_name: 'Ebook Converter',
@@ -1127,7 +1128,8 @@ const STRINGS = {
     net_scan: "文档扫描",
     net_bg: "AI 抠图",
     net_idphoto: "证件照制作",
-    net_restore: "AI 工具箱",
+    net_restore: "老照片修复",
+  net_watermark: "视频去水印",
     net_devtools: "效率工具箱",
 
     t_ebook_name: '电子书转换',
@@ -1197,7 +1199,8 @@ const STRINGS = {
     net_scan: 'ドキュメントスキャン',
     net_bg: 'AI 切り抜き',
     net_idphoto: '証明写真',
-    net_restore: 'AI ツールボックス',
+    net_restore: '写真修復',
+  net_watermark: '動画ウォーターマーク削除',
     net_devtools: '効率ツールボックス',
 
     t_ebook_name: '電子書籍コンバーター',
@@ -1805,7 +1808,8 @@ const STRINGS = {
     net_scan: '문서 스캔',
     net_bg: 'AI 누끼',
     net_idphoto: '증명사진',
-    net_restore: 'AI 도구상자',
+    net_restore: '사진 복원',
+  net_watermark: '워터마크 제거',
     net_devtools: '효율 도구상자',
 
     t_ebook_name: '전자책 변환기',
@@ -2413,7 +2417,8 @@ const STRINGS = {
     net_scan: 'Dokument-Scan',
     net_bg: 'AI-Freisteller',
     net_idphoto: 'Bewerbungsfoto',
-    net_restore: 'AI-Toolbox',
+    net_restore: 'Foto-Restaurierung',
+  net_watermark: 'Wasserzeichen',
     net_devtools: 'Effizienz-Toolbox',
 
     t_ebook_name: 'E-Book-Konverter',
