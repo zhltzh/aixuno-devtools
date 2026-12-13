@@ -2,13 +2,13 @@ import { t, setLang, getLang, apply, LANGUAGES } from './i18n.js';
 import { TOOLS_LIST } from './tools-list.js';
 
 const SITE_NETWORK = [
-  { key: 'net_md', href: 'https://aixuno.com/' },
+  { key: 'net_md', href: 'https://md.aixuno.com/' },
   { key: 'net_img', href: 'https://image.aixuno.com/' },
   { key: 'net_zip', href: 'https://compress.aixuno.com/' },
   { key: 'net_pdf', href: 'https://pdf.aixuno.com/' },
   { key: 'net_scan', href: 'https://scan.aixuno.com/' },
   { key: 'net_bg', href: 'https://bg.aixuno.com/' },
-  { key: 'net_idphoto', href: 'https://idphoto.aixuno.com/' },
+  { key: 'net_idphoto', href: 'https://aixuno.com/' },
   { key: 'net_restore', href: 'https://restore.aixuno.com/' },
   { key: 'net_watermark', href: 'https://watermark.aixuno.com/' },
   { key: 'net_devtools', href: null },
@@ -58,13 +58,13 @@ export function initLayout(activeTool) {
     <p class="footer-brand">Aixuno <span class="grad">Devtools</span></p>
     <p class="footer-tag" data-i18n="foot_tag">Free local utilities — files never leave your device.</p>
     <nav class="footer-nav">
-      <a href="https://aixuno.com/">Markdown Converter</a>
+      <a href="https://md.aixuno.com/">Markdown Converter</a>
       <a href="https://image.aixuno.com/">Image Tools</a>
       <a href="https://compress.aixuno.com/">File Compress</a>
       <a href="https://pdf.aixuno.com/">PDF Tools</a>
       <a href="https://scan.aixuno.com/">Document Scan</a>
       <a href="https://bg.aixuno.com/">AI Cutout</a>
-      <a href="https://idphoto.aixuno.com/">ID Photo</a>
+      <a href="https://aixuno.com/">ID Photo</a>
       <a href="https://restore.aixuno.com/">Old Photo Restore</a>
       <a href="https://watermark.aixuno.com/">Video Watermark</a>
     </nav>

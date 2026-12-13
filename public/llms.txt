@@ -97,7 +97,7 @@
 All conversion and processing happens in the visitor's browser. No file is uploaded to an Aixuno server. There is no account system.
 
 ## Aixuno tool ecosystem
-- Markdown conversion: https://aixuno.com/
+- Markdown conversion: https://md.aixuno.com/
 - Image tools: https://image.aixuno.com/
 - File compression: https://compress.aixuno.com/
 - PDF tools: https://pdf.aixuno.com/
@@ -105,4 +105,4 @@ All conversion and processing happens in the visitor's browser. No file is uploa
 - Document scanner: https://scan.aixuno.com/
 - Old photo restoration: https://restore.aixuno.com/
 - Video watermark removal: https://watermark.aixuno.com/
-- ID photo maker: https://idphoto.aixuno.com/
+- ID photo maker: https://aixuno.com/
