@@ -4,7 +4,7 @@ export const STRINGS = {
     lang_label: 'Language',
 
     home_title: 'Free Online Dev Utilities',
-    home_page_title: 'Aixuno Devtools — Free Local File & Developer Utilities',
+    home_page_title: 'Free Local File & Developer Utilities — 40+ Browser Tools (No Upload) | Aixuno Devtools',
     home_title_grad: 'all local, all free',
     home_lead: 'Ebook converter, MD5 modifier, hash checker, timestamp, Base64, JSON tools, text diff, QR codes and password generator — every tool runs in your browser, files never leave your device.',
     home_badge1: 'No upload',
@@ -587,7 +587,7 @@ export const STRINGS = {
     lang_label: '语言',
 
     home_title: '免费在线效率工具箱',
-    home_page_title: 'Aixuno Devtools — 免费本地文件与开发者工具箱',
+    home_page_title: '免费本地文件与开发者工具 — 40+ 浏览器小工具，不上传 | Aixuno Devtools',
     home_title_grad: '全部本地处理',
     home_lead: '电子书转换、MD5 修改器、哈希校验、时间戳转换、Base64、JSON 工具、文本对比、二维码与密码生成——每个工具都在浏览器中运行，文件永不离开你的设备。',
     home_badge1: '不上传',
@@ -1178,7 +1178,7 @@ export const STRINGS = {
     lang_label: '言語',
 
     home_title: '無料のオンライン開発ユーティリティ',
-    home_page_title: 'Aixuno Devtools — 無料のローカルファイル・開発者ツール',
+    home_page_title: '無料ローカル ファイル＆開発ユーティリティ — 40以上のブラウザツール | Aixuno Devtools',
     home_title_grad: 'すべてローカル、すべて無料',
     home_lead: '電子書籍コンバーター、MD5 修正、ハッシュ計算、タイムスタンプ、Base64、JSON ツール、テキスト差分、QR コード、パスワード生成——すべてのツールがブラウザ内で動作し、ファイルが端末外に出ることはありません。',
     home_badge1: 'アップロードなし',
@@ -1787,7 +1787,7 @@ export const STRINGS = {
     lang_label: '언어',
 
     home_title: '무료 온라인 개발 유틸리티',
-    home_page_title: 'Aixuno Devtools — 무료 로컬 파일·개발자 도구',
+    home_page_title: '무료 로컬 파일 & 개발 유틸리티 — 40개 이상 브라우저 도구 | Aixuno Devtools',
     home_title_grad: '모두 로컬, 모두 무료',
     home_lead: '전자책 변환기, MD5 수정, 해시 확인, 타임스탬프, Base64, JSON 도구, 텍스트 비교, QR 코드, 비밀번호 생성 — 모든 도구가 브라우저에서 실행되며 파일은 절대 기기를 벗어나지 않습니다.',
     home_badge1: '업로드 없음',
@@ -2396,7 +2396,7 @@ export const STRINGS = {
     lang_label: 'Sprache',
 
     home_title: 'Kostenlose Online-Entwicklertools',
-    home_page_title: 'Aixuno Devtools — Kostenlose lokale Datei- & Entwicklertools',
+    home_page_title: 'Kostenlose lokale Datei- & Entwickler-Tools — 40+ Browser-Tools | Aixuno Devtools',
     home_title_grad: 'alles lokal, alles kostenlos',
     home_lead: 'E-Book-Konverter, MD5-Modifikator, Hash-Prüfung, Zeitstempel, Base64, JSON-Tools, Text-Diff, QR-Codes und Passwort-Generator — jedes Tool läuft im Browser, Dateien verlassen Ihr Gerät nie.',
     home_badge1: 'Kein Upload',
