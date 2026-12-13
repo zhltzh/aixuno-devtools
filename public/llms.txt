@@ -1,0 +1,108 @@
+# Aixuno Devtools — Free Local File & Developer Utilities
+
+> Free browser-based utilities: ebook converter (EPUB/PDF/Word/HTML), MD5 modifier, hash checker, timestamp, Base64, JSON/CSV, text diff, QR codes, image, video and audio tools, everyday calculators. Everything runs locally in the browser — files are never uploaded to any server. No account, no sign-up.
+
+## Site
+- Name: Aixuno Devtools
+- Homepage: https://devtools.aixuno.com/ — Free online utilities that run entirely in your browser: ebook converter (EPUB to PDF/Word/HTML, Markdown to EPUB), MD5 modifier, file hash checker, timestamp converter, Base64, URL encoder, JSON formatter, JSON⇄CSV, text diff, QR codes and password generator. Nothing is uploaded.
+- Purpose: everyday file, media and developer utilities with 100% local processing
+- Languages: English (default), Chinese, Japanese, Korean, German — switched in-page, single URL per tool
+- Tools index: https://devtools.aixuno.com/index.html
+
+## Tools
+- Audio Converter: https://devtools.aixuno.com/audio-convert.html
+  Summary: Convert audio between MP3, WAV, OGG, AAC and FLAC in your browser — no upload, free, local.
+- Audio Merger: https://devtools.aixuno.com/audio-merge.html
+  Summary: Join multiple audio files into one — same-format clips merge without re-encoding. Free, local, no upload.
+- Audio Trimmer: https://devtools.aixuno.com/audio-trim.html
+  Summary: Cut a segment out of any audio file — stream copy keeps original quality. Free, local, no upload.
+- Audio Volume: https://devtools.aixuno.com/audio-volume.html
+  Summary: Boost or reduce audio volume in dB, or normalize loudness to a standard level — free, local, no upload.
+- Base64 Encoder / Decoder: https://devtools.aixuno.com/base64.html
+  Summary: UTF-8 safe Base64 encode and decode for text, plus file-to-Base64. Runs locally, free, no upload.
+- Color Tool: https://devtools.aixuno.com/color-tool.html
+  Summary: Convert colors between HEX, RGB and HSL, preview them, and generate lighten/darken variants. Free, local.
+- Cron Expression Tool: https://devtools.aixuno.com/cron-parser.html
+  Summary: Parse cron expressions in plain language (English/中文) and preview the next run times. Free, local.
+- Date Calculator: https://devtools.aixuno.com/date-calculator.html
+  Summary: Calculate the difference between two dates (days, weeks, workdays), add or subtract days, and count down to a target date. Free, local.
+- Ebook Converter — EPUB to PDF, Word, HTML, TXT: https://devtools.aixuno.com/ebook-convert.html
+  Summary: Convert EPUB to PDF, Word, HTML or plain text, or turn Markdown and HTML files into EPUB ebooks — everything runs locally in your browser, nothing is uploaded.
+- EXIF Viewer & Remover: https://devtools.aixuno.com/exif-tool.html
+  Summary: View photo EXIF metadata (GPS, camera, date) and download a clean copy with all metadata stripped — files never leave your device.
+- Grid Cutter: https://devtools.aixuno.com/grid-cutter.html
+  Summary: Cut an image into a grid for social posting — 3×3 (nine-grid), 2×2, or any custom rows and columns. Free, local.
+- File Hash Checker: https://devtools.aixuno.com/hash-calculator.html
+  Summary: Calculate MD5, SHA-1, SHA-256 and SHA-512 locally in your browser and verify against expected values. No upload, free.
+- HTML Entities Tool: https://devtools.aixuno.com/html-entities.html
+  Summary: Escape and unescape HTML entities — named and numeric — for safe embedding. Free, local, no upload.
+- Image MD5 Modifier: https://devtools.aixuno.com/image-md5.html
+  Summary: Batch change image MD5 fingerprints without visual changes — instant, local, ZIP download. Free, no upload.
+- Image Stitcher: https://devtools.aixuno.com/image-stitcher.html
+  Summary: Stitch multiple screenshots or photos into one long image (vertical or horizontal), with spacing, alignment and background color. Free, local.
+- JSON ⇄ CSV Converter: https://devtools.aixuno.com/json-csv.html
+  Summary: Convert JSON arrays to CSV and CSV back to JSON — delimiter options, header toggle, all local and free.
+- JSON Formatter: https://devtools.aixuno.com/json-format.html
+  Summary: Beautify, minify, validate, escape and unescape JSON — free, local, precise error locations.
+- JWT Decoder: https://devtools.aixuno.com/jwt-decoder.html
+  Summary: Decode JWT tokens — header, payload and expiry time, all locally in your browser. No verification, no upload.
+- MD5 Modifier: https://devtools.aixuno.com/md5-modifier.html
+  Summary: Change a file's MD5 fingerprint instantly in your browser — no re-encoding, no upload, batch supported. Free and private.
+- Meme Maker: https://devtools.aixuno.com/meme-maker.html
+  Summary: Add classic top/bottom text to any image to make a meme — white Impact text with black outline, PNG download. Free, local.
+- Mortgage Calculator: https://devtools.aixuno.com/mortgage-calculator.html
+  Summary: Calculate mortgage monthly payments — equal installment (等额本息) and equal principal (等额本金), with amortization details. Free, local.
+- Password Generator: https://devtools.aixuno.com/password.html
+  Summary: Generate strong random passwords with custom character sets — cryptographically secure, local, free.
+- QR Code Generator & Scanner: https://devtools.aixuno.com/qrcode.html
+  Summary: Generate QR codes from text and decode QR images — size, margin and colors configurable. Free, local, no upload.
+- Random Picker: https://devtools.aixuno.com/random-picker.html
+  Summary: Pick random names or items from a list — lucky draw, roll call, raffles. Free, local, no upload.
+- Regex Tester: https://devtools.aixuno.com/regex-tester.html
+  Summary: Test regular expressions live — flags, highlighted matches and capture groups. Free, local, no upload.
+- Screenshot Beautifier: https://devtools.aixuno.com/screenshot-beautify.html
+  Summary: Wrap screenshots in a gradient card with rounded corners and shadow — ready to share. Free, local, no upload.
+- Income Tax Calculator: https://devtools.aixuno.com/tax-calculator.html
+  Summary: Estimate China individual income tax (IIT) from gross monthly salary, social insurance and special deductions. Free, local.
+- Text Diff: https://devtools.aixuno.com/text-diff.html
+  Summary: Compare two texts line by line with added and removed highlights. Free, local, no upload.
+- Timestamp Converter: https://devtools.aixuno.com/timestamp.html
+  Summary: Convert Unix timestamps to dates and back — seconds/milliseconds, ISO 8601, UTC and relative time. Free, local, no upload.
+- Typing Test: https://devtools.aixuno.com/typing-test.html
+  Summary: Test your typing speed in WPM/CPM with live accuracy — English and Chinese passages, all local and free.
+- Unit Converter: https://devtools.aixuno.com/unit-converter.html
+  Summary: Convert length, weight, temperature, area, data size and speed units — mm to inches, kg to pounds, °C to °F and more. Free, local.
+- URL Encoder / Decoder: https://devtools.aixuno.com/url-encode.html
+  Summary: Percent-encode and decode URLs, and inspect query parameters in a table. Free, local, no upload.
+- UUID Generator: https://devtools.aixuno.com/uuid-generator.html
+  Summary: Generate random UUID v4 identifiers in bulk — cryptographically secure, runs locally, free.
+- Video Frame Extractor: https://devtools.aixuno.com/video-frames.html
+  Summary: Extract frames from a video — one frame every N seconds or just the cover image. Batch PNG download as ZIP. Free, local.
+- Video FX: https://devtools.aixuno.com/video-fx.html
+  Summary: Speed up, slow down, reverse or mirror a video — all in your browser with ffmpeg.wasm. Free, local, no upload.
+- Video Merger: https://devtools.aixuno.com/video-merge.html
+  Summary: Join multiple video clips into one — same-codec clips are merged without re-encoding, keeping original quality. Free, local.
+- Video to GIF: https://devtools.aixuno.com/video-to-gif.html
+  Summary: Convert MP4/WebM/MOV video to GIF in your browser — trim range, width and FPS under your control. Free, local, no upload.
+- Video to MP3: https://devtools.aixuno.com/video-to-mp3.html
+  Summary: Extract the audio track from any video as an MP3 — podcasts, BGM, voice notes. Runs locally, free, no upload.
+- Video Trimmer: https://devtools.aixuno.com/video-trim.html
+  Summary: Cut a segment out of any video without uploading — set start and duration, download the clip. Free, local.
+- Watermark Images: https://devtools.aixuno.com/watermark-tool.html
+  Summary: Add text watermarks to photos in batch — position, opacity, size and color under your control. Free, local, no upload.
+- Word Counter: https://devtools.aixuno.com/word-counter.html
+  Summary: Count characters, Chinese characters, English words, sentences and lines — ideal for submissions and platforms with limits. Free, local.
+
+## Privacy
+All conversion and processing happens in the visitor's browser. No file is uploaded to an Aixuno server. There is no account system.
+
+## Aixuno tool ecosystem
+- Markdown conversion: https://aixuno.com/
+- Image tools: https://image.aixuno.com/
+- File compression: https://compress.aixuno.com/
+- PDF tools: https://pdf.aixuno.com/
+- AI background removal: https://bg.aixuno.com/
+- Document scanner: https://scan.aixuno.com/
+- Old photo restoration: https://restore.aixuno.com/
+- Video watermark removal: https://watermark.aixuno.com/
+- ID photo maker: https://idphoto.aixuno.com/
