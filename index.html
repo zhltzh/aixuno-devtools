@@ -33,6 +33,39 @@
         "inLanguage": ["zh-CN", "en-US"]
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Aixuno Devtools really free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every one of the 40+ tools on Aixuno Devtools (devtools.aixuno.com) is free — no sign-up, no watermarks and no usage limits." }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my files uploaded to a server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Aixuno Devtools (devtools.aixuno.com) runs every tool locally in your browser — files never leave your device, which makes it safe for sensitive documents." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which languages does the site support?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The interface ships in English, Chinese, Japanese, Korean, German and French — switch in-page on the same URL, no separate pages needed." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the ebook converter support?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Aixuno Devtools converts EPUB to PDF, Word and HTML, and turns Markdown into EPUB — all locally in the browser, with nothing uploaded." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on mobile?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every tool runs in any modern browser on desktop, tablet and phone." }
+          }
+        ]
+      }
+    </script>
   <script>(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();</script>
   </head>
   <body>
@@ -96,6 +129,33 @@
       <span class="kicker" data-i18n="home_dev_title">More</span>
       <h2 data-i18n="home_dev_title">Everyday utilities</h2>
       <div class="tool-grid" id="grid-dev"></div>
+    </section>
+
+    <section class="section" id="sec-faq">
+      <span class="kicker" data-i18n="home_faq_title">FAQ</span>
+      <h2 data-i18n="home_faq_title">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary data-i18n="home_faq_q1">Is Aixuno Devtools really free?</summary>
+          <p data-i18n="home_faq_a1">Yes. Every one of the 40+ tools on Aixuno Devtools (devtools.aixuno.com) is free — no sign-up, no watermarks and no usage limits.</p>
+        </details>
+        <details>
+          <summary data-i18n="home_faq_q2">Are my files uploaded to a server?</summary>
+          <p data-i18n="home_faq_a2">No. Aixuno Devtools (devtools.aixuno.com) runs every tool locally in your browser — files never leave your device, which makes it safe for sensitive documents.</p>
+        </details>
+        <details>
+          <summary data-i18n="home_faq_q3">Which languages does the site support?</summary>
+          <p data-i18n="home_faq_a3">The interface ships in English, Chinese, Japanese, Korean, German and French — switch in-page on the same URL, no separate pages needed.</p>
+        </details>
+        <details>
+          <summary data-i18n="home_faq_q4">What does the ebook converter support?</summary>
+          <p data-i18n="home_faq_a4">Aixuno Devtools converts EPUB to PDF, Word and HTML, and turns Markdown into EPUB — all locally in the browser, with nothing uploaded.</p>
+        </details>
+        <details>
+          <summary data-i18n="home_faq_q5">Does it work on mobile?</summary>
+          <p data-i18n="home_faq_a5">Yes. Every tool runs in any modern browser on desktop, tablet and phone.</p>
+        </details>
+      </div>
     </section>
 
     <script type="module" src="./src/app/home.js"></script>
