@@ -39,6 +39,9 @@ jobs:
       - name: Generate language variants (zh/ja/ko/de)
         run: node scripts/gen-lang-variants.mjs
 
+      - name: Verify meta descriptions (guard)
+        run: node scripts/verify-meta.mjs
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
