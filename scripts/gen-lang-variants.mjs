@@ -11,7 +11,7 @@ import { META_DESC } from './meta-descriptions.mjs'
 const root = dirname(fileURLToPath(import.meta.url))
 const dist = join(root, '..', 'dist')
 const BASE = 'https://devtools.aixuno.com'
-const LANGS = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR', de: 'de-DE' }
+const LANGS = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR', de: 'de-DE', fr: 'fr-FR' }
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -92,8 +92,9 @@ for (const file of pages) {
       `<link rel="alternate" hreflang="zh-CN" href="${BASE}/zh/${file === 'index.html' ? '' : file}" />`,
       `<link rel="alternate" hreflang="ja" href="${BASE}/ja/${file === 'index.html' ? '' : file}" />`,
       `<link rel="alternate" hreflang="ko" href="${BASE}/ko/${file === 'index.html' ? '' : file}" />`,
-      `<link rel="alternate" hreflang="de" href="${BASE}/de/${file === 'index.html' ? '' : file}" />`,
-      `<link rel="alternate" hreflang="x-default" href="${enUrl}" />`,
+`<link rel="alternate" hreflang="de" href="${BASE}/de/${file === 'index.html' ? '' : file}" />`,
+`<link rel="alternate" hreflang="fr" href="${BASE}/fr/${file === 'index.html' ? '' : file}" />`,
+`<link rel="alternate" hreflang="x-default" href="${enUrl}" />`,
     ].join('\n    ')
     out = out.replace(
       /(<link rel="canonical" href="[^"]*" \/>\s*\r?\n?)/,
@@ -115,7 +116,7 @@ const baseUrls = [
   ...new Set(
     allLocs.map((u) => {
       const path = u.slice(BASE.length)
-      const m = path.match(/^\/(zh|ja|ko|de)(?=\/|$)/)
+      const m = path.match(/^\/(zh|ja|ko|de|fr)(?=\/|$)/)
       return m ? BASE + path.slice(m[1].length + 1) : u
     })
   ),

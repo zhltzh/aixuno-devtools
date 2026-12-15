@@ -138,4 +138,11 @@ export const META_DESC = {
     "word-counter.html": "Zeichen, Wörter, Sätze, Absätze und Bytes live zählen — ideal für Entwürfe und Limits. Läuft lokal im Browser, kostenlos, ohne Upload.",
     "qrcode.html": "QR-Codes erstellen und aus Bildern lesen — Farbe und Größe anpassbar. Alles lokal im Browser, kostenlos, ohne Upload.",
   },
+  fr: {
+    "timestamp.html": "Convertissez les timestamps Unix en dates et inversement — secondes/millisecondes, ISO 8601, UTC et local, avec horloge en direct. Gratuit, en local dans le navigateur, sans envoi.",
+    "base64.html": "Encodez et décodez du texte et des fichiers en Base64 — compatible UTF-8, images comprises. Tout tourne dans le navigateur, gratuit, sans envoi.",
+    "url-encode.html": "Encodez et décodez des URL en pourcent, inspectez chaque paramètre de requête. Gratuit, en local dans le navigateur, sans envoi ni inscription.",
+    "word-counter.html": "Comptez en direct caractères, mots, phrases, paragraphes et octets — idéal pour les brouillons et les limites. Tourne en local, gratuit, sans envoi.",
+    "qrcode.html": "Créez des codes QR et décodez-les depuis des images — couleur et taille réglables. Tout en local dans le navigateur, gratuit, sans envoi.",
+  },
 };
