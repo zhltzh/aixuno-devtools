@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { STRINGS } from '../src/i18n.js'
+import { META_DESC } from './meta-descriptions.mjs'
 
 const root = dirname(fileURLToPath(import.meta.url))
 const dist = join(root, '..', 'dist')
@@ -66,14 +67,17 @@ for (const file of pages) {
       out = out.replace(/(name="twitter:title" content=")[^"]*(")/, `$1${esc(titleText)}$2`)
     }
 
-    // 5. meta description
-    if (leadKey && S[leadKey]) {
+    // 5. meta description — prefer the dedicated SEO table (proper 75-120
+    // char descriptions); fall back to the visible lead string for pages
+    // that have no entry there.
+    const metaDesc = META_DESC[lang]?.[file] || (leadKey && S[leadKey])
+    if (metaDesc) {
       out = out.replace(
         /(<meta\s+name="description"\s+content=")[^"]*(")/,
-        `$1${esc(S[leadKey])}$2`
+        `$1${esc(metaDesc)}$2`
       )
-      out = out.replace(/(property="og:description" content=")[^"]*(")/, `$1${esc(S[leadKey])}$2`)
-      out = out.replace(/(name="twitter:description" content=")[^"]*(")/, `$1${esc(S[leadKey])}$2`)
+      out = out.replace(/(property="og:description" content=")[^"]*(")/, `$1${esc(metaDesc)}$2`)
+      out = out.replace(/(name="twitter:description" content=")[^"]*(")/, `$1${esc(metaDesc)}$2`)
     }
 
     // 6. canonical + og:url
