@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Free Developer Utilities — Aixuno Devtools</title>
+    <meta name="description" content="All developer utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aixuno Devtools" />
+    <meta property="og:title" content="Free Developer Utilities — Aixuno Devtools" />
+    <meta property="og:description" content="All developer utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads." />
+    <meta property="og:url" content="https://devtools.aixuno.com/c-dev.html" />
+    <meta property="og:image" content="https://devtools.aixuno.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free Developer Utilities — Aixuno Devtools" />
+    <meta name="twitter:description" content="All developer utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads." />
+    <meta name="twitter:image" content="https://devtools.aixuno.com/og.png" />
+    <link rel="canonical" href="https://devtools.aixuno.com/c-dev.html" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232f6bff'/%3E%3Cpath fill='%23fff' d='m8 5 5 9.5L18 5h2.5L13 19h-1L5.5 5H8Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script>(function(){try{var s=localStorage.getItem("aixuno-theme");if(s==="light"||s==="dark"){document.documentElement.setAttribute("data-theme",s)}}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Aixuno Devtools really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every one of the 40+ tools on Aixuno Devtools (devtools.aixuno.com) is free — no sign-up, no watermarks and no usage limits."}},{"@type":"Question","name":"Are my files uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Aixuno Devtools (devtools.aixuno.com) runs every tool locally in your browser — files never leave your device, which makes it safe for sensitive documents."}},{"@type":"Question","name":"Which languages does the site support?","acceptedAnswer":{"@type":"Answer","text":"The interface ships in English, Chinese, Japanese, Korean, German and French — switch in-page on the same URL, no separate pages needed."}},{"@type":"Question","name":"What does the ebook converter support?","acceptedAnswer":{"@type":"Answer","text":"Aixuno Devtools converts EPUB to PDF, Word and HTML, and turns Markdown into EPUB — all locally in the browser, with nothing uploaded."}},{"@type":"Question","name":"Does it work on mobile?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every tool runs in any modern browser on desktop, tablet and phone."}}]}</script>
+  </head>
+  <body>
+    <div class="page-head">
+      <div class="wrap">
+      <div class="theme-slot"><button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></div>
+        <span class="eyebrow">🧰 <span data-i18n="nav_dev">dev</span></span>
+        <h1 data-i18n="hub_dev_h1">Free Developer Utilities</h1>
+        <p class="lead" data-i18n="hub_dev_lead">All developer utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads.</p>
+      </div>
+    </div>
+    <div class="wrap tool-body">
+      <div class="tool-grid" id="hub-grid"></div>
+    </div>
+    <script type="module" src="./src/app/hub.js"></script>
+  </body>
+</html>

@@ -16,14 +16,71 @@ const SITE_NETWORK = [
 
 const NAV_GROUPS = [
   { key: 'nav_home', href: './index.html' },
-  { key: 'nav_files', href: './index.html#sec-files' },
-  { key: 'nav_images', href: './index.html#sec-images' },
-  { key: 'nav_videos', href: './index.html#sec-videos' },
-  { key: 'nav_audios', href: './index.html#sec-audios' },
-  { key: 'nav_text', href: './index.html#sec-text' },
-  { key: 'nav_daily', href: './index.html#sec-daily' },
-  { key: 'nav_dev', href: './index.html#sec-dev' },
+  { key: 'nav_files', href: './c-files.html' },
+  { key: 'nav_images', href: './c-images.html' },
+  { key: 'nav_videos', href: './c-videos.html' },
+  { key: 'nav_audios', href: './c-audios.html' },
+  { key: 'nav_text', href: './c-text.html' },
+  { key: 'nav_daily', href: './c-daily.html' },
+  { key: 'nav_dev', href: './c-dev.html' },
 ];
+
+// 与页面可见 FAQ（home_faq_*）一致的英文 JSON-LD 注入由 scripts/ 注入 head；
+// 此处渲染的可见区块负责满足"结构化数据须与页面内容一致"。
+const FAQ_KEYS = ['q1', 'q2', 'q3', 'q4', 'q5'];
+
+function buildExtraSections(current) {
+  const wrap = document.createElement('div');
+  wrap.className = 'wrap';
+
+  // 相关工具（仅工具页：hub 页自身即分组列表，首页有自己的区块）
+  if (current) {
+    const related = TOOLS_LIST.filter((x) => x.group === current.group && x.id !== current.id).slice(0, 4);
+    if (related.length) {
+      const rel = document.createElement('section');
+      rel.className = 'section';
+      rel.id = 'sec-related';
+      rel.innerHTML = `
+        <span class="kicker" data-i18n="rel_title">Related tools</span>
+        <h2 data-i18n="rel_subtitle">Keep going with these</h2>
+        <div class="tool-grid" id="grid-related"></div>`;
+      wrap.appendChild(rel);
+      const grid = rel.querySelector('#grid-related');
+      for (const tool of related) {
+        const a = document.createElement('a');
+        a.className = 'tool-tile';
+        a.href = tool.href;
+        a.innerHTML = `
+          <span class="t-icon" aria-hidden="true">${tool.icon}</span>
+          <span>
+            <h3>${t(tool.nameKey)}</h3>
+            <p>${t(tool.descKey)}</p>
+          </span>`;
+        grid.appendChild(a);
+      }
+    }
+  }
+
+  // 通用 FAQ（工具页 + hub 页；首页已有手写 FAQ 区，跳过）
+  const path = location.pathname;
+  if (!/(^|\/)index\.html?$/.test(path) && path !== '/') {
+    const faq = document.createElement('section');
+    faq.className = 'section';
+    faq.id = 'sec-faq';
+    faq.innerHTML = `
+      <span class="kicker" data-i18n="home_faq_title">FAQ</span>
+      <h2 data-i18n="home_faq_title">Frequently asked questions</h2>
+      <div class="faq-list">
+        ${FAQ_KEYS.map(
+          (k) =>
+            `<details class="faq-item"><summary data-i18n="home_faq_${k}"></summary><p data-i18n="home_faq_a${k.slice(1)}"></p></details>`
+        ).join('')}
+      </div>`;
+    wrap.appendChild(faq);
+  }
+
+  return wrap.childElementCount ? wrap : null;
+}
 
 export function initLayout(activeTool) {
   const current = TOOLS_LIST.find((x) => x.id === activeTool);
@@ -52,6 +109,8 @@ export function initLayout(activeTool) {
   headerWrap.append(network, bar);
   document.body.prepend(headerWrap);
 
+  // 相关工具 + 通用 FAQ 区（置于 footer 之前，apply() 之前完成 DOM 组装）
+  const extras = buildExtraSections(current);
   const footer = document.createElement('footer');
   footer.className = 'site-footer';
   footer.innerHTML = `
@@ -69,6 +128,7 @@ export function initLayout(activeTool) {
       <a href="https://watermark.aixuno.com/">Video Watermark</a>
     </nav>
     <p class="footer-note" data-i18n="footer_note">100% local processing · no accounts · no uploads</p>`;
+  if (extras) document.body.append(extras);
   document.body.append(footer);
 
   const langSwitch = bar.querySelector('.lang-switch');

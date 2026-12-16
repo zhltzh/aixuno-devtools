@@ -3,6 +3,13 @@ import { resolve } from 'node:path';
 
 const pages = [
   'index',
+  'c-files',
+  'c-images',
+  'c-videos',
+  'c-audios',
+  'c-text',
+  'c-daily',
+  'c-dev',
   'ebook-convert',
   'md5-modifier',
   'hash-calculator',
