@@ -3057,7 +3057,7 @@ export const STRINGS = {
     lang_label: 'Langue',
 
     home_title: 'Utilitaires dev gratuits en ligne',
-    home_page_title: 'Outils gratuits pour fichiers et développeurs — 40+ outils dans le navigateur | Aixuno',
+    home_page_title: 'Outils fichiers & développeurs — 40+ outils navigateur | Aixuno',
     home_title_grad: 'tout en local, tout gratuit',
     home_lead: 'Convertisseur d’ebooks, modificateur MD5, vérificateur de hachage, timestamp, Base64, outils JSON, diff de texte, QR codes et générateur de mots de passe — chaque outil tourne dans votre navigateur, les fichiers ne quittent jamais votre appareil.',
     home_badge1: 'Aucun envoi',

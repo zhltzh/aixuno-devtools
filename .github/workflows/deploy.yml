@@ -42,6 +42,9 @@ jobs:
       - name: Verify meta descriptions (guard)
         run: node scripts/verify-meta.mjs
 
+      - name: SEO lint (title/h1/canonical/og-image guard)
+        run: node scripts/seo-lint.mjs dist
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
