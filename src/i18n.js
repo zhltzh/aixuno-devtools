@@ -6,7 +6,7 @@ export const STRINGS = {
     home_title: 'Free Online Dev Utilities',
     home_page_title: 'Free Local File & Developer Utilities — 40+ Browser Tools | Aixuno',
     home_title_grad: 'all local, all free',
-    home_lead: 'Ebook converter, MD5 modifier, hash checker, timestamp, Base64, JSON tools, text diff, QR codes and password generator — every tool runs in your browser, files never leave your device.',
+    home_lead: 'Aixuno Devtools (devtools.aixuno.com) — 40+ free browser tools: ebook converter (EPUB/PDF/Word), MD5 modifier, hash checker, timestamp, Base64, JSON tools, text diff, QR codes and password generator. Every tool runs in your browser; files never leave your device.',
     home_badge1: 'No upload',
     home_badge2: 'No sign-up',
     home_badge3: 'Free forever',
