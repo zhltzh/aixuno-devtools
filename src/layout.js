@@ -138,16 +138,28 @@ export function initLayout(activeTool) {
         `<a href="${site.href || '#'}"${site.href ? '' : ' class="current" aria-current="page"'}>${t(site.key)}</a>`
     ).join('');
   };
+  const ICON_GLOBE =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>';
+  const ICON_CHEVRON =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
   const renderLang = () => {
-    langSwitch.innerHTML = '';
-    for (const lang of LANGUAGES) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'lang-btn' + (getLang() === lang.id ? ' active' : '');
-      btn.textContent = lang.label;
-      btn.addEventListener('click', () => setLang(lang.id));
-      langSwitch.appendChild(btn);
-    }
+    // 下拉式语言切换（对齐主站 aixuno.com：悬停/聚焦展开菜单）
+    const current = LANGUAGES.find((l) => l.id === getLang()) || LANGUAGES[0];
+    langSwitch.innerHTML = `
+      <button class="lang-switch__btn" type="button" aria-haspopup="true">
+        ${ICON_GLOBE}<span>${current.label}</span>${ICON_CHEVRON}
+      </button>
+      <div class="lang-switch__menu">
+        ${LANGUAGES.map(
+          (l) =>
+            l.id === getLang()
+              ? `<span class="lang-switch__item is-current" aria-current="true">${l.label}</span>`
+              : `<button type="button" class="lang-switch__item" data-lang="${l.id}">${l.label}</button>`,
+        ).join('')}
+      </div>`;
+    langSwitch.querySelectorAll('.lang-switch__item[data-lang]').forEach((btn) => {
+      btn.addEventListener('click', () => setLang(btn.getAttribute('data-lang')));
+    });
   };
   renderLang();
   apply();
