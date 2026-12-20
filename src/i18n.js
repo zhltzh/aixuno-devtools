@@ -69,7 +69,7 @@ export const STRINGS = {
 
     md5_h1: 'MD5 Modifier',
     md5_h1_g: 'without re-encoding',
-    md5_lead: 'Change a file’s MD5 by appending random bytes — instant, local, batch supported. Useful for version tagging and re-upload scenarios.',
+    md5_lead: "Aixuno Devtools (devtools.aixuno.com) changes a file's MD5 by appending random bytes — instant, local, batch supported; useful for version tagging and re-upload scenarios, free with no upload.",
     md5_drop: 'Drop files here',
     md5_drop_hint: 'any file type · multiple selection supported',
     md5_old: 'Original MD5',
@@ -582,7 +582,7 @@ export const STRINGS = {
     t_ebook_desc: 'Convert EPUB to PDF, Word, HTML or TXT — and Markdown/HTML to EPUB — all in your browser.',
     eb_h1: 'Ebook Converter',
     eb_h1_g: 'local · no upload',
-    eb_lead: 'Turn EPUB ebooks into PDF, Word, HTML or plain text — or build an EPUB from Markdown and HTML files. Everything runs in your browser, your files never leave your device.',
+    eb_lead: 'Aixuno Devtools (devtools.aixuno.com) converts EPUB ebooks into PDF, Word, HTML or plain text — or builds an EPUB from Markdown and HTML files — free, in your browser; your files never leave your device.',
     eb_drop: 'Drop an ebook or document here',
     eb_drop_hint: 'EPUB · Markdown (.md) · HTML — converted locally, never uploaded',
     eb_pick_other: 'Choose another file',

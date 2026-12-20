@@ -95,7 +95,7 @@ export function initLayout(activeTool) {
   const bar = document.createElement('header');
   bar.className = 'topbar';
   bar.innerHTML = `
-    <a class="brand" href="./index.html">Aixuno <span class="brand-sep">/</span><span class="grad">Devtools</span></a>
+    <a class="brand" href="https://aixuno.com/" title="Aixuno" aria-label="Aixuno home">Aixuno</a><span class="brand-sep">/</span><a class="brand brand-site" href="./index.html"><span class="grad">Devtools</span></a>
     <nav class="topnav">
       ${NAV_GROUPS.map((g) => `<a href="${g.href}" data-i18n="${g.key}">${t(g.key)}</a>`).join('')}
     </nav>

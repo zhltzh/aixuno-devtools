@@ -113,6 +113,7 @@ body {
 }
 
 .brand-sep { color: var(--ink-soft); margin: 0 4px; }
+.brand-site { margin-right: 0; }
 
 .topnav { display: flex; gap: 2px; margin-left: 8px; overflow-x: auto; }
 
