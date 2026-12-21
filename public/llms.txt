@@ -6,7 +6,7 @@
 
 ## Site
 - Name: Aixuno Devtools
-- Homepage: https://devtools.aixuno.com/ — Free online utilities that run entirely in your browser: ebook converter (EPUB to PDF/Word/HTML, Markdown to EPUB), MD5 modifier, file hash checker, timestamp converter, Base64, URL encoder, JSON formatter, JSON⇄CSV, text diff, QR codes and password generator. Nothing is uploaded.
+- Homepage: https://devtools.aixuno.com/ — Free online utilities that run entirely in your browser: ebook converter (EPUB to PDF/Word, Markdown to EPUB), MD5 modifier, hash checker, timestamp, Base64, JSON tools, text diff, QR codes and password generator. Nothing is uploaded.
 - Purpose: everyday file, media and developer utilities with 100% local processing
 - Languages: English (default), Chinese, Japanese, Korean, German — switched in-page, single URL per tool
 - Tools index: https://devtools.aixuno.com/index.html
@@ -22,10 +22,24 @@
   Summary: Boost or reduce audio volume in dB, or normalize loudness to a standard level — free, local, no upload.
 - Base64 Encoder / Decoder: https://devtools.aixuno.com/base64.html
   Summary: UTF-8 safe Base64 encode and decode for text, plus file-to-Base64. Runs locally, free, no upload.
+- Free Audio Utilities: https://devtools.aixuno.com/c-audios.html
+  Summary: All audio utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile.
+- Free Calculators and Everyday Tools: https://devtools.aixuno.com/c-daily.html
+  Summary: All calculators and everyday tools on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile.
+- Free Developer Utilities: https://devtools.aixuno.com/c-dev.html
+  Summary: All developer utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile.
+- Free File Utilities: https://devtools.aixuno.com/c-files.html
+  Summary: All file utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile.
+- Free Image Utilities: https://devtools.aixuno.com/c-images.html
+  Summary: All image utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile.
+- Free Text and Data Utilities: https://devtools.aixuno.com/c-text.html
+  Summary: All text and data utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile.
+- Free Video Utilities: https://devtools.aixuno.com/c-videos.html
+  Summary: All video utilities on Aixuno Devtools run locally in your browser — free, no sign-up, no uploads, works on desktop and mobile.
 - Color Tool: https://devtools.aixuno.com/color-tool.html
   Summary: Convert colors between HEX, RGB and HSL, preview them, and generate lighten/darken variants. Free, local.
 - Cron Expression Tool: https://devtools.aixuno.com/cron-parser.html
-  Summary: Parse cron expressions in plain language (English/中文) and preview the next run times. Free, local.
+  Summary: Parse cron expressions into plain English and list the next scheduled run times — catch a bad schedule before it ships. Runs entirely in your browser, free, no upload.
 - Date Calculator: https://devtools.aixuno.com/date-calculator.html
   Summary: Calculate the difference between two dates (days, weeks, workdays), add or subtract days, and count down to a target date. Free, local.
 - Ebook Converter — EPUB to PDF, Word, HTML, TXT: https://devtools.aixuno.com/ebook-convert.html
@@ -53,7 +67,7 @@
 - Meme Maker: https://devtools.aixuno.com/meme-maker.html
   Summary: Add classic top/bottom text to any image to make a meme — white Impact text with black outline, PNG download. Free, local.
 - Mortgage Calculator: https://devtools.aixuno.com/mortgage-calculator.html
-  Summary: Calculate mortgage monthly payments — equal installment (等额本息) and equal principal (等额本金), with amortization details. Free, local.
+  Summary: Calculate mortgage monthly payments — compare the equal-instalment and equal-principal methods, with interest totals and the full amortization schedule. Runs locally in your browser, free.
 - Password Generator: https://devtools.aixuno.com/password.html
   Summary: Generate strong random passwords with custom character sets — cryptographically secure, local, free.
 - QR Code Generator & Scanner: https://devtools.aixuno.com/qrcode.html

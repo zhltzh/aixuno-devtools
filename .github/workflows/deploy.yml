@@ -33,6 +33,9 @@ jobs:
       - name: Prepare ffmpeg assets
         run: npm run setup:ffmpeg
 
+      - name: Generate llms.txt / llms-full.txt
+        run: node scripts/gen-llms.mjs
+
       - name: Build
         run: npm run build
 
